@@ -1,6 +1,3 @@
-# Interactive Manhattan Plots
-*Updated on April, 20th 2016*
-
 ## Contents
 1. [Introduction](#Introduction)
 1. [Interactions](#Interactions)
