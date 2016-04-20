@@ -1,7 +1,17 @@
 # Interactive Manhattan Plots
 *Updated on April, 20th 2016*
 
-[[_TOC_]]
+## Contents
+1. [Introduction](#Introduction)
+1. [Interactions](#Interactions)
+  1. [Zooming](#Zooming)
+  1. [Settings](#Settings)
+    1. [Filter](#Filter)
+    1. [Display](#Display)
+    1. [Color](#Color)
+    1. [Tracks](#Tracks)
+  1. [Searching](#Searching)
+  1. [Download plots](#Download plots)
 
 [The interactive Manhattan plots]
 
@@ -54,7 +64,7 @@ Here the user can control the coloring of each marker/SNP based. By default the 
 Here the user can activate additional tracks to be displayed underneath the Manhattan plot. 
 As of now only one the gene density track is available. In future more tracks will be added and we will add the option to upload user defined tracks. 
 
-### Searching/Highlighting
+### Searching
 
 On the top of the page an autocomplete field enables the user to search for a specific gene or a candidate gene list. By selecting the gene or candidate gene list will highlight the genes in the Manhattan plots with a vertical line. It is possible to add multiple genes/candidate gene lists.
 
