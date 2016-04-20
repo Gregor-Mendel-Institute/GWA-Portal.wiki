@@ -1,14 +1,14 @@
 ## Contents
-1. [Introduction](#Introduction)
-1. [Interactions](#Interactions)
-  1. [Zooming](#Zooming)
-  1. [Settings](#Settings)
-    1. [Filter](#Filter)
-    1. [Display](#Display)
-    1. [Color](#Color)
-    1. [Tracks](#Tracks)
-  1. [Searching](#Searching)
-  1. [Download plots](#Download plots)
+1. [Introduction](#introduction)
+1. [Interactions](#interactions)
+  1. [Zooming](#zooming)
+  1. [Settings](#settings)
+    1. [Filter](#filter)
+    1. [Display](#display)
+    1. [Color](#color)
+    1. [Tracks](#tracks)
+  1. [Searching](#searching)
+  1. [Download plots](#download-plots)
 
 [[images/manhattanplot.jpg|alt=Manhattan plots]]
 *Figure 1 - Manhattan plots*
