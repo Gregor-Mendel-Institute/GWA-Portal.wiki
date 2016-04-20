@@ -13,7 +13,8 @@
   1. [Searching](#Searching)
   1. [Download plots](#Download plots)
 
-[The interactive Manhattan plots]
+[[images/manhattanplot.jpg|alt=Manhattan plots]]
+*Figure 1 - Manhattan plots*
 
 ## Introduction
 
@@ -43,9 +44,15 @@ Once the user is zoomed in a small enough region, a basic gene annotation Track 
 Moving the mouser over a gene will display a popup with additional information about the gene. Clicking on the gene will open the TAIR information page for that gene.  
 If the user zooms further down, a more detailed gene annotation track containing single gene features will be displayed. This time the vertical line will not only highlight the corresponding gene but also the gene feature. 
 
+[[images/zooming.gif|align=center|width=970px]]  
+Figure 2 - Zooming interactions
+
 ### Settings
 
-In the top left corner there is a gear icon. Clicking on that will open a settings menu with 4 different tabs (see figure 3):
+In the top left corner there is a gear icon. Clicking on that will open a settings menu with 4 different tabs (see figure 3)
+
+[[images/settings.gif|align=center|width=970px]]
+Figure 3 - Settings
 
 #### Filter
 
@@ -66,8 +73,13 @@ As of now only one the gene density track is available. In future more tracks wi
 
 ### Searching
 
-On the top of the page an autocomplete field enables the user to search for a specific gene or a candidate gene list. By selecting the gene or candidate gene list will highlight the genes in the Manhattan plots with a vertical line. It is possible to add multiple genes/candidate gene lists.
+On the top of the page an autocomplete field enables the user to search for a specific gene or a candidate gene list. By selecting the gene or candidate gene list will highlight the genes in the Manhattan plots with a vertical line. It is possible to add multiple genes/candidate gene lists (see figure 4).
+
+[[images/search.gif|align=center|width=970px]]  
+Figure 4 - Searching for genes/candidate gene lists
 
 ### Download plots
 
 By clicking on the download button on the top right side of the page, a popup will be displayed. The user can select a chromosome and a MAC/MAF cutoff for the static plots.
+
+[[images/download_popup.png|align=center]]
