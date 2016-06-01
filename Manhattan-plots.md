@@ -8,6 +8,13 @@
     1. [Color](#color)
     1. [Tracks](#tracks)
   1. [Searching](#searching)
+  1. [SNP-Popup](#snp-popup)
+    1. [SNP Detail page](#snp-detail-page)
+    1. [Linkage Disequilibrium plots](#linkage-disequilibrium-plots)
+      1. [Highlight SNPs in LD for this SNP](#highlight-snps-in-ld-for-this-snp)
+      1. [Show LD in this region](#show-ld-in-this-region)
+      1. [Calculate exact LD in this region](#calculate-exact-ld-in-this-region)
+   
   1. [Download plots](#download-plots)
 
 [[images/manhattanplot.jpg|alt=Manhattan plots]]
@@ -75,9 +82,56 @@ On the top of the page an autocomplete field enables the user to search for a sp
 [[images/search.gif|align=center|width=970px]]  
 *Figure 4 - Searching for genes/candidate gene lists*
 
+### SNP-Popup
+
+Clicking on a marker in the Manhattan plot will open a popup with some additional options to choose from. 
+
+[[images/snp_popup.png|align=center|width=970px]]  
+*Figure 5 - Popup when clicking on a SNP*
+
+#### SNP-Detail page
+
+The SNP Detail page will show show additional information for the specific SNP. See this [page](snp-detail-page) for more infos.
+
+#### Linkage Disequilibrium plots
+
+Sometimes it might be useful to visualize the [linkage disequilibrium](https://en.wikipedia.org/wiki/Linkage_disequilibrium) between the markers in a Manhattan plot. This can be useful to understand complex peaks. Two of the options (**_Highlight SNPs in LD for this SNP_** and **_Show LD in this region_** are only available, if an LD analysis was carried out after the GWAS analysis. The LD analysis will calculate pair wise r² values for the top 12500 significant SNPs.
+
+##### Highlight SNPs in LD for this SNP
+
+> This option is only displayed if the GWAS analysis was followed by a LD analysis
+
+Using the LD data for the top 12500 associations, SNPs that are in high LD will be colored according to their r² value ranging from blue (low LD) to red (high LD).
+
+[[images/global_ld.png|align=center|width=970px]]  
+*Figure 6 - Show SNPs that are in high LD with the corresponding marker*
+
+
+##### Show LD in this region
+
+> This option is only displayed if the GWAS analysis was followed by a LD analysis
+
+Using the LD data for the top 12500 associations, pair-wise r² values for 500 markers around the specific SNP are displayed as a LD triangle plot below the Manhattan plot. 
+
+When the user moves the mouse over a SNP in the Manhattan plot, all the markers above a certail r² threshold will be color coded. This way the user can easily find markers that are in high LD with the chosen SNP. Furthermore the corresponding markers in the LD triangle are highlighted. 
+
+When the user moves the mouse over a square (pair-wise r² value) in the LD triangle plot, the corresponding two SNPs in the Manhattan plot will be displayed.  
+
+[[images/ld_triangle.gif|align=center|width=970px]]  
+*Figure 7 - Moving the mouse over a SNP in the Manhattan plot*
+
+
+[[images/ld_triangle.gif|align=center|width=970px]]  
+*Figure 8 - Moving the mouse over a square in the LD triangle plot*
+
+##### Calculate exact LD in this region
+
+This option - unlike the first two - is always available. 
+It works the same way as the **_Show LD in this region_** option. However unlike the **_Show LD in this region_**, this option will calculate pair-wise r² values for all 500 markers around the selected SNP. This will result in a smaller region for the LD triangle plot, as it will consider all the markers and not only the significant ones. 
+
 ### Download plots
 
 By clicking on the download button on the top right side of the page, a popup will be displayed. The user can select a chromosome and a MAC/MAF cutoff for the static plots.
 
 [[images/download_popup.png|align=center]]  
-*Figure 5 - Download popup*
+*Figure 8 - Download popup*
