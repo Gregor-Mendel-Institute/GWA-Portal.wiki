@@ -95,7 +95,7 @@ The SNP Detail page will show show additional information for the specific SNP. 
 
 #### Linkage Disequilibrium plots
 
-Sometimes it might be useful to visualize the [linkage disequilibrium](https://en.wikipedia.org/wiki/Linkage_disequilibrium) between the markers in a Manhattan plot. This can be useful to understand complex peaks. Two of the options (**_Highlight SNPs in LD for this SNP_** and **_Show LD in this region_** are only available, if an LD analysis was carried out after the GWAS analysis. The LD analysis will calculate pair wise r² values for the top 12500 significant SNPs.
+Sometimes it might be useful to visualize the [linkage disequilibrium](https://en.wikipedia.org/wiki/Linkage_disequilibrium) between the markers in a Manhattan plot. This can be useful to understand complex peaks. Two of the options (**_Highlight SNPs in LD for this SNP_** and **_Show LD in this region_**) are only available, if an LD analysis was carried out after the GWAS analysis. The LD analysis will calculate pair wise r² values for the top 12500 significant SNPs.
 
 ##### Highlight SNPs in LD for this SNP
 
