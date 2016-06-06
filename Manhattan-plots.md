@@ -117,7 +117,7 @@ When the user moves the mouse over a SNP in the Manhattan plot, all the markers 
 
 When the user moves the mouse over a square (pair-wise r² value) in the LD triangle plot, the corresponding two SNPs in the Manhattan plot will be displayed.  
 
-[[images/ld_triangle.gif|align=center|width=970px]]  
+[[images/ld_triangle.png|align=center|width=970px]]  
 *Figure 7 - Moving the mouse over a SNP in the Manhattan plot*
 
 
